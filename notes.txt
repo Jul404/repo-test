@@ -1,0 +1,6 @@
+git init für den start
+git add <file>
+git commit - "yout commit message"
+ccv
+
+kk
