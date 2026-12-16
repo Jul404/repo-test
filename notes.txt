@@ -5,5 +5,3 @@ ccv
 
 kk
 loop
-git 
-hart
